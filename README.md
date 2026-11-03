@@ -1,5 +1,10 @@
 # azurlane-daily-tools
 
+[![CI](https://github.com/AtelierMizumi/azurlane-daily-tools/actions/workflows/ci.yml/badge.svg)](https://github.com/AtelierMizumi/azurlane-daily-tools/actions/workflows/ci.yml)
+[![Platform: Linux / Waydroid](https://img.shields.io/badge/Platform-Linux%20%7C%20Waydroid-blue.svg)](https://waydro.id/)
+[![Python](https://img.shields.io/badge/Python-3.11+-yellow.svg?logo=python)](https://python.org/)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-green.svg)](LICENSE)
+
 Tool tự động hoá daily Azur Lane chạy trên Waydroid (Arch Linux + Wayland/niri), đứng trên vai [ALAS (AzurLaneAutoScript)](https://github.com/LmeSzinc/AzurLaneAutoScript).
 
 ## Cài đặt & chạy nhanh
